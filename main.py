@@ -4,7 +4,6 @@ def main(page: ft.Page):
     page.title = "contador con Flet"
     page.vertical_alignment = ft.MainAxisAlignment.CENTER
 
-    # control que muestra el numero
     txt_number = ft.TextField(value="0", text_align=ft.TextAlign.RIGHT, width=100)
 
     def restar(e):
@@ -27,5 +26,4 @@ def main(page: ft.Page):
     )
 
 
-# punto de entrada de la aplicación
 ft.run(main)
